@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Company | Wilbert's Protection Company | Pearland, TX</title>
+  <meta name="description" content="Wilbert's Protection Company is a security company in Pearland, TX. Call (281) 845-4078 to learn about private security service and residential security.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#101114",
+            paper: "#ffffff",
+            accent: "#1f86e8",
+            accentDark: "#0b4cab",
+            line: "#dfe5ee",
+            muted: "#6f7783",
+            soft: "#f4f6fa",
+            navy: "#0f2a63",
+            sky: "#eaf4ff",
+            panel: "#f6f7fa"
+          },
+          fontFamily: {
+            display: ["Figtree", "sans-serif"],
+            body: ["Open Sans", "sans-serif"]
+          },
+          boxShadow: {
+            card: "0 22px 45px rgba(16, 17, 20, 0.08)",
+            soft: "0 16px 36px rgba(16, 17, 20, 0.06)"
+          },
+          borderRadius: {
+            panel: "28px",
+            shell: "34px"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; }
+    html { scroll-behavior: smooth; }
+    body { background: #ffffff; }
+    .hero-overlay { background: linear-gradient(90deg, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.3) 38%, rgba(0, 0, 0, 0.12) 68%, rgba(0, 0, 0, 0.04) 100%); }
+    .ticker-track { animation: marquee 24s linear infinite; }
+    .rolling-button { position: relative; overflow: hidden; }
+    .rolling-text { --line-height-abs: 19.2px; display: flex; overflow: hidden; width: max-content; font-family: "Figtree", sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2em; text-shadow: 0 var(--line-height-abs) 0 currentColor; }
+    .rolling-text span { display: block; white-space: pre; transition: transform 0.35s cubic-bezier(.2, .65, .2, 1); }
+    .rolling-button:hover .rolling-text span { transform: translateY(calc(-1 * var(--line-height-abs))); }
+    .blue-button { background: linear-gradient(180deg, #2397ef 0%, #0d479f 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24); }
+    .blue-button:hover { background: linear-gradient(180deg, #2fa4f8 0%, #0d4daf 100%); }
+    .section-chip { display: inline-flex; align-items: center; gap: 0.45rem; border-radius: 9999px; background: #eef1f6; color: #2f3641; padding: 0.5rem 0.9rem; font-family: "Figtree", sans-serif; font-size: 12px; font-weight: 500; line-height: 1; }
+    .section-chip-blue { background: #e9f3ff; color: #245897; }
+    .panel-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 26%, rgba(16, 17, 20, 0.58) 100%); pointer-events: none; }
+    .feature-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 20%, rgba(0, 0, 0, 0.58) 100%); z-index: 0; }
+    .blog-frame::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.02) 58%); pointer-events: none; }
+    .footer-backdrop::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7, 11, 16, 0.82), rgba(10, 14, 20, 0.7)); pointer-events: none; }
+    .fade-card { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+    .fade-card:hover { transform: translateY(-4px); box-shadow: 0 26px 46px rgba(16, 17, 20, 0.1); }
+    .service-tab { writing-mode: vertical-rl; transform: rotate(180deg); }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (max-width: 767px) { .rolling-text { --line-height-abs: 16.8px; font-size: 14px; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ticker-track { animation: none; }
+      .fade-card, .rolling-text span { transition: none; }
+      .fade-card:hover, .rolling-button:hover .rolling-text span { transform: none; }
+    }
+  </style>
+</head>
+<body class="font-body text-ink antialiased">
+  <div class="min-h-screen">
+    <header class="bg-white">
+      <div class="bg-gradient-to-r from-[#1f97ef] to-[#0e3d8f] text-white">
+        <div class="mx-auto flex max-w-[1440px] items-center justify-center gap-7 px-4 py-3 text-[11px] font-semibold italic sm:px-6 lg:px-8">
+          <p>Your Protection Is Our Business!!</p>
+          <span class="hidden h-4 w-px bg-white/35 sm:block"></span>
+          <a href="tel:2813033802" class="transition hover:text-white/80">(281) 303-3802</a>
+        </div>
+      </div>
+
+      <div class="mx-auto flex max-w-[1440px] items-center justify-between border-b border-line px-7 py-6 sm:px-8 lg:px-10">
+        <a href="#home" class="flex items-center gap-3">
+          <img src="https://framerusercontent.com/images/EThTQuzQMMEDkkKAvZuxyqUEU.webp?height=319&width=600" alt="Wilbert's Protection logo" class="h-14 w-auto sm:h-16">
+        </a>
+        <nav class="hidden items-center gap-10 font-display text-[15px] font-semibold text-[#2e2f35] md:flex">
+          <a href="#home" class="transition hover:text-ink">Home</a>
+          <a href="#about" class="transition hover:text-ink">About Us</a>
+          <a href="#blogs" class="transition hover:text-ink">Blogs</a>
+          <a href="#contact" class="transition hover:text-ink">Contact Us</a>
+        </nav>
+        <a href="#contact" class="rolling-button blue-button inline-flex items-center rounded-full px-7 py-4 text-white transition">
+          <span class="rolling-text"><span>Call Us Today</span></span>
+        </a>
+      </div>
+
+      <section id="home" class="mx-auto max-w-[1440px] px-5 pb-3 pt-3 sm:px-7 lg:px-8">
+        <div class="relative min-h-[660px] overflow-hidden rounded-shell sm:min-h-[720px] lg:min-h-[724px]">
+          <div class="absolute inset-0">
+            <img src="https://framerusercontent.com/images/aqKqULxk2nCkOR3EVwmScLd224.webp?height=1024&width=1920" alt="Security team member" class="h-full w-full object-cover object-[72%_center]">
+            <div class="hero-overlay absolute inset-0"></div>
+          </div>
+          <div class="relative flex min-h-[660px] items-center px-8 py-12 sm:min-h-[720px] sm:px-16 lg:min-h-[724px] lg:px-[88px]">
+            <div class="max-w-[640px]">
+              <div class="section-chip bg-white/95">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M14.5 5.5l4 4"></path>
+                  <path d="M4 20l4.8-1 8.9-8.9a2.8 2.8 0 10-4-4L4.8 15 4 20z"></path>
+                </svg>
+                <span>Wilberts Protection</span>
+              </div>
+              <h1 class="mt-9 font-display text-[52px] font-semibold leading-[1.02] tracking-[-0.05em] text-white sm:text-[64px] lg:text-[70px]">Welcome to Wilbert's Protection Company</h1>
+              <p class="mt-6 max-w-[600px] font-display text-[21px] font-medium leading-[1.45] tracking-[-0.03em] text-white">Delivering Reliable Armed and Unarmed Security Services to Protect What Matters Most.</p>
+              <a href="#contact" class="rolling-button blue-button mt-10 inline-flex items-center justify-center rounded-full px-8 py-4 text-white transition">
+                <span class="rolling-text"><span>Contact Us Today!</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <section class="overflow-hidden bg-white px-5 pb-10 pt-2 sm:px-7 lg:px-8">
+      <div class="ticker-track flex min-w-max gap-2 whitespace-nowrap font-display text-[22px] italic tracking-[-0.04em] text-[#2d78d3]">
+        <span>Guided by experience</span>
+        <span>&mdash;</span>
+        <span>Committed to excellence</span>
+        <span>&mdash;</span>
+        <span>Empowered by insight</span>
+        <span>&mdash;</span>
+        <span>Guided by experience</span>
+        <span>&mdash;</span>
+        <span>Committed to excellence</span>
+        <span>&mdash;</span>
+        <span>Empowered by insight</span>
+      </div>
+    </section>
+
+    <main>
+      <section id="about" class="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+        <div class="grid gap-8 lg:grid-cols-2 lg:items-start">
+          <div>
+            <div class="section-chip">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 4v16"></path>
+                <path d="M4 12h16"></path>
+              </svg>
+              <span>About us</span>
+            </div>
+            <h2 class="mt-6 max-w-[420px] font-display text-[46px] font-semibold leading-[1.08] tracking-[-0.045em] text-ink sm:text-[54px]">Welcome to Wilberts Protection</h2>
+          </div>
+          <div class="pt-1">
+            <p class="max-w-[610px] text-[18px] leading-[1.85] text-[#4e5560]">Wilbert's Protection Company is a leading security company in Texas. We provide both armed and unarmed security personnel to businesses, corporations, hotels, warehouses, construction sites, apartment complexes, strip centers, and many more organizations.</p>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-3">
+          <article class="fade-card rounded-panel bg-gradient-to-br from-white to-[#f0f3f8] p-7 shadow-soft">
+            <div class="flex items-start justify-between gap-5">
+              <div>
+                <p class="font-display text-[48px] font-semibold leading-none tracking-[-0.05em] text-ink">15+</p>
+                <h3 class="mt-3 font-display text-[16px] font-semibold leading-tight">Years of Experience</h3>
+                <p class="mt-3 text-[14px] leading-7 text-muted">Protecting businesses and communities across Texas.</p>
+              </div>
+              <div class="rounded-2xl bg-white p-3 shadow-soft">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5 text-[#6e7682]" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+                  <path d="M3 12a9 9 0 0118 0"></path>
+                  <path d="M12 3v2"></path>
+                </svg>
+              </div>
+            </div>
+          </article>
+          <article class="fade-card rounded-panel bg-gradient-to-br from-white to-[#f0f3f8] p-7 shadow-soft">
+            <div class="flex items-start justify-between gap-5">
+              <div>
+                <p class="font-display text-[48px] font-semibold leading-none tracking-[-0.05em] text-ink">24/7</p>
+                <h3 class="mt-3 font-display text-[16px] font-semibold leading-tight">24 Hrs Support</h3>
+                <p class="mt-3 text-[14px] leading-7 text-muted">Available day and night protection without interruption.</p>
+              </div>
+              <div class="rounded-2xl bg-white p-3 shadow-soft">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5 text-[#6e7682]" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 7v5l3 2"></path>
+                  <path d="M21 12a9 9 0 11-3-6.7"></path>
+                </svg>
+              </div>
+            </div>
+          </article>
+          <article class="fade-card rounded-panel bg-gradient-to-br from-white to-[#f0f3f8] p-7 shadow-soft">
+            <div class="flex items-start justify-between gap-5">
+              <div>
+                <p class="font-display text-[48px] font-semibold leading-none tracking-[-0.05em] text-ink">100%</p>
+                <h3 class="mt-3 font-display text-[16px] font-semibold leading-tight">Commitment to Safety</h3>
+                <p class="mt-3 text-[14px] leading-7 text-muted">Certified experts meeting industry standards.</p>
+              </div>
+              <div class="rounded-2xl bg-white p-3 shadow-soft">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5 text-[#6e7682]" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l7 3v5c0 5.25-3.25 8.75-7 10-3.75-1.25-7-4.75-7-10V6l7-3z"></path>
+                  <path d="M9.5 12.5l1.8 1.8 3.8-4.1"></path>
+                </svg>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-4 overflow-hidden rounded-shell">
+          <img src="https://framerusercontent.com/images/vg2wche2bbkhJXZjgEGVHHDXo.webp?height=1050&width=2100" alt="Security monitoring room" class="h-[300px] w-full object-cover sm:h-[420px] lg:h-[520px]">
+        </div>
+      </section>
+
+      <section class="bg-panel py-14 sm:py-16 lg:py-20">
+        <div class="mx-auto max-w-[1440px] rounded-shell bg-[#f6f6f7] px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+          <div class="text-center">
+            <div class="section-chip section-chip-blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 4l-2 5h4l-2 11 2-7H9l3-9z"></path>
+              </svg>
+              <span>We provide</span>
+            </div>
+            <h2 class="mx-auto mt-6 max-w-[900px] font-display text-[34px] font-semibold leading-[1.1] tracking-[-0.05em] text-ink sm:text-[46px] lg:text-[58px]">Full-service provider offering mobile emergency services and in-store services for residential, commercial, and automotive customers.</h2>
+          </div>
+
+          <div class="mt-10 grid gap-4 lg:grid-cols-[1.55fr_1fr]">
+            <article class="fade-card relative overflow-hidden rounded-panel bg-[#eaf1fb] p-6 shadow-soft sm:p-8">
+              <div class="grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
+                <div>
+                  <h3 class="max-w-[280px] font-display text-[24px] font-semibold leading-[1.18] sm:text-[28px]">Highly Trained Security Professionals</h3>
+                  <p class="mt-5 max-w-[420px] text-[14px] leading-8 text-muted">Many of our guards have backgrounds in law enforcement, and all of our guards must meet the highest standards for employment, including recurring background checks and continuous training. Our professionally trained security officers are experienced in handling all types of security threats and situations to meet the exact concerns of every customer.</p>
+                </div>
+                <div class="flex justify-center lg:justify-end">
+                  <img src="https://framerusercontent.com/images/MbZbLEPs0zSt3k9QHLaIPAopRQ.png?height=755&width=562" alt="Security professional" class="h-[230px] w-auto object-contain sm:h-[280px]">
+                </div>
+              </div>
+            </article>
+
+            <article class="fade-card overflow-hidden rounded-panel bg-white shadow-soft">
+              <img src="https://framerusercontent.com/images/UseqWw8VcSH4OuITlDSPGxxAM.webp?height=600&width=1200" alt="Residential automotive support" class="h-[240px] w-full object-cover">
+            </article>
+
+            <article class="fade-card overflow-hidden rounded-panel bg-white shadow-soft">
+              <img src="https://framerusercontent.com/images/2OzYMUmgSxds8xIIpzU5FhwntI.webp?height=854&width=1280" alt="Radio communication" class="h-[250px] w-full object-cover">
+            </article>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <article class="fade-card rounded-panel bg-white p-7 shadow-soft">
+                <h3 class="font-display text-[26px] font-semibold leading-[1.18]">Serving a Wide Range of Businesses</h3>
+                <p class="mt-4 text-[14px] leading-8 text-muted">We cater to a wide variety of business organizations including corporations, hotels, warehouses, construction sites, apartment complexes, strip centers, and more, delivering dependable protection tailored to each client's needs.</p>
+              </article>
+
+              <article class="feature-card relative overflow-hidden rounded-panel bg-[#101010] p-7 text-white shadow-soft">
+                <img src="https://framerusercontent.com/images/aqKqULxk2nCkOR3EVwmScLd224.webp?height=1024&width=1920" alt="Full-service solutions" class="absolute inset-0 h-full w-full object-cover">
+                <div class="relative z-10">
+                  <h3 class="font-display text-[26px] font-semibold leading-[1.15]">Full-Service Solutions</h3>
+                  <p class="mt-4 text-[14px] leading-8 text-white/84">Wilbert's Protection Company performs a survey of every facility we work with to determine the security and access needs that best suit our clients. We provide both storefront and mobile call-out services for residential and commercial needs.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="bg-white py-16 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-[1440px] px-5 sm:px-7 lg:px-8">
+          <div class="max-w-[650px]">
+            <div class="section-chip section-chip-blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 4l-2 5h4l-2 11 2-7H9l3-9z"></path>
+              </svg>
+              <span>We provide</span>
+            </div>
+            <h2 class="mt-6 font-display text-[48px] font-semibold leading-[1.02] tracking-[-0.05em] text-ink sm:text-[58px]">Our Services</h2>
+            <p class="mt-6 max-w-[640px] text-[17px] leading-[1.85] text-muted">We offer a wide range of security services, including on-site security, mobile patrol services, event security, and much more. Every security service we provide is customized to meet the specific needs of our clients.</p>
+          </div>
+
+          <div class="mt-14 grid gap-8 lg:grid-cols-[0.18fr_0.57fr_0.25fr] lg:items-stretch">
+            <div class="order-2 flex items-end gap-4 lg:order-1 lg:min-h-[640px] lg:flex-col lg:items-start lg:justify-end">
+              <div class="rounded-full border border-ink p-3 text-ink">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l7 3v5c0 5.25-3.25 8.75-7 10-3.75-1.25-7-4.75-7-10V6l7-3z"></path>
+                  <path d="M12 9.2l2 4h4.1l-3.35 2.45 1.25 4.15L12 17.2 8 19.8l1.25-4.15L5.9 13.2H10l2-4z"></path>
+                </svg>
+              </div>
+              <div class="max-w-[180px] font-display text-[32px] font-medium leading-[1.12] tracking-[-0.04em] text-ink">Private Security Service</div>
+            </div>
+
+            <article class="order-1 relative overflow-hidden rounded-shell bg-[#101010] lg:order-2">
+              <div class="panel-image absolute inset-0">
+                <img src="https://framerusercontent.com/images/2DaXFSEOw1uQmZmFICg8mze5U8g.webp?height=730&width=730" alt="Private security service" class="h-full w-full object-cover">
+              </div>
+              <div class="relative flex min-h-[520px] flex-col justify-end p-6 text-white sm:min-h-[560px] sm:p-8 lg:min-h-[640px] lg:p-10">
+                <p class="max-w-[440px] text-[15px] leading-[1.9] text-white">Enhance your safety with private security service from Wilbert's Protection Company. We provide customized protection for individuals and businesses alike. Trained in risk assessment and crisis management, every unarmed and armed security guard on our team ensures comprehensive security, offering you peace of mind around the clock.</p>
+                <div class="mt-8 flex justify-end">
+                  <div class="rounded-[28px] bg-white px-8 py-5 text-[#111318] shadow-soft">
+                    <div class="font-display text-[58px] font-light leading-none tracking-[-0.05em]">01</div>
+                    <div class="mt-1 font-display text-[18px] leading-none">Private Security Service</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="order-3 hidden min-h-[640px] grid-cols-3 lg:grid">
+              <div class="flex items-center justify-center border-l border-line">
+                <div class="service-tab font-display text-[24px] font-medium tracking-[-0.04em] text-[#c6c9ce]">02 Retail Security</div>
+              </div>
+              <div class="flex items-center justify-center border-l border-line">
+                <div class="service-tab font-display text-[24px] font-medium tracking-[-0.04em] text-[#c6c9ce]">03 Pearlands Locksmith</div>
+              </div>
+              <div class="flex items-center justify-center border-l border-r border-line">
+                <div class="service-tab font-display text-[24px] font-medium tracking-[-0.04em] text-[#c6c9ce]">04 Residential Security</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="bg-navy py-14 sm:py-16 lg:py-20">
+        <div class="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div class="rounded-shell bg-white p-8 shadow-card sm:p-10 lg:p-12">
+            <div class="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
+              <div>
+                <h2 class="font-display text-[36px] font-semibold leading-[1.1] tracking-[-0.04em] text-ink sm:text-[44px]">Better Yet, See Us In Person!</h2>
+                <p class="mt-4 max-w-[430px] text-[17px] leading-8 text-muted">Get in touch and we'll get back to you as soon as we can. We look forward to hearing from you!</p>
+
+                <div class="mt-8 overflow-hidden rounded-[22px] border border-black/10 bg-white shadow-soft">
+                  <div class="grid sm:grid-cols-[1fr_140px]">
+                    <div class="p-5 sm:p-6">
+                      <p class="text-[14px] font-semibold text-ink">Business Hours</p>
+                      <div class="mt-4 border-t border-line pt-4 text-[13px] uppercase tracking-[0.02em] text-[#9da4af]">
+                        <p>MON - FRI - 9:00 am - 5:00 pm</p>
+                        <p class="mt-3">SAT - SUN - Closed</p>
+                      </div>
+                      <a href="https://www.google.com/maps/search/8618+Hawk+Rd+Pearland+TX+77584" class="blue-button mt-6 inline-flex items-center gap-3 rounded-xl px-5 py-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-white transition hover:translate-y-[-1px]">
+                        <span>Maps Location</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <path d="M14 5h5v5"></path>
+                          <path d="M10 14L19 5"></path>
+                          <path d="M19 14v5h-5"></path>
+                          <path d="M5 10V5h5"></path>
+                        </svg>
+                      </a>
+                    </div>
+                    <div class="min-h-[170px]">
+                      <img src="https://framerusercontent.com/images/yjpxNehcNWCIfsmnRioM0yxDBk.webp?height=1022&width=2046" alt="Locksmith team member" class="h-full w-full object-cover">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <form class="grid gap-5">
+                <div>
+                  <label for="name" class="mb-2 block text-[13px] font-semibold text-[#3d4450]">Name *</label>
+                  <input id="name" type="text" placeholder="Your Name" class="w-full rounded-md border border-[#d6dbe3] px-4 py-3 text-sm outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/15">
+                </div>
+                <div>
+                  <label for="email" class="mb-2 block text-[13px] font-semibold text-[#3d4450]">Email Address *</label>
+                  <input id="email" type="email" placeholder="Email" class="w-full rounded-md border border-[#d6dbe3] px-4 py-3 text-sm outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/15">
+                </div>
+                <div>
+                  <label for="message" class="mb-2 block text-[13px] font-semibold text-[#3d4450]">Message / Project Brief</label>
+                  <textarea id="message" rows="4" placeholder="Write Your message or project brief here..." class="w-full rounded-md border border-[#d6dbe3] px-4 py-3 text-sm outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/15"></textarea>
+                </div>
+                <label class="flex items-start gap-3 text-[13px] leading-6 text-[#7b838f]">
+                  <input type="checkbox" class="mt-1 h-4 w-4 rounded border-[#cfd6df] text-accent focus:ring-accent/20">
+                  <span>By submitting this form, you agree to our friendly privacy policy.</span>
+                </label>
+                <button type="button" class="rolling-button blue-button inline-flex w-fit items-center justify-center rounded-full px-7 py-4 text-white transition">
+                  <span class="rolling-text"><span>Book appointment</span></span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blogs" class="bg-white py-16 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <div class="section-chip">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 6h14"></path>
+                  <path d="M5 12h14"></path>
+                  <path d="M5 18h8"></path>
+                </svg>
+                <span>Blogs</span>
+              </div>
+              <h2 class="mt-6 font-display text-[42px] font-semibold leading-[1.08] tracking-[-0.05em] text-ink sm:text-[52px]">Security Insights &amp; Updates</h2>
+              <p class="mt-4 max-w-[620px] text-[17px] leading-8 text-muted">Stay informed with expert advice, safety tips, and industry news.</p>
+            </div>
+            <a href="#" class="rolling-button blue-button inline-flex items-center rounded-full px-7 py-4 text-white transition">
+              <span class="rolling-text"><span>View Latest Blogs!</span></span>
+            </a>
+          </div>
+
+          <article class="blog-frame relative mt-12 overflow-hidden rounded-shell">
+            <img src="https://framerusercontent.com/images/XCRy4JT4MTvD5ZNfZR6wTHHAlA.webp?height=600&width=1200" alt="Featured private security article" class="h-[340px] w-full object-cover sm:h-[420px] lg:h-[500px]">
+            <div class="absolute inset-x-0 bottom-0 top-0 flex items-end p-4 sm:p-6 lg:items-center lg:p-8">
+              <div class="max-w-[320px] rounded-[26px] bg-white p-6 shadow-card sm:max-w-[360px] sm:p-7">
+                <div class="section-chip section-chip-blue text-[11px]">The Importance of Private Security: Safeguarding Your Assets</div>
+                <h3 class="mt-5 font-display text-[28px] font-semibold leading-[1.12] tracking-[-0.04em] text-ink">The Importance of Private Security: Safeguarding Your Assets</h3>
+                <p class="mt-4 text-[14px] leading-7 text-muted">In an era of rising security concerns, businesses and individuals are turning to private security services to protect their assets. Whether you...</p>
+                <a href="#" class="mt-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white transition hover:bg-accentDark">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M7 17L17 7"></path>
+                    <path d="M8 7h9v9"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="mt-8 grid gap-6 lg:grid-cols-3">
+            <article class="fade-card">
+              <div class="overflow-hidden rounded-[26px]">
+                <img src="https://framerusercontent.com/images/2OzYMUmgSxds8xIIpzU5FhwntI.webp?height=854&width=1280" alt="Private security business guide" class="h-[220px] w-full object-cover">
+              </div>
+              <h3 class="mt-5 font-display text-[22px] font-medium leading-[1.35] text-ink">How to Choose the Right Private Security Service for Your Business</h3>
+              <p class="mt-3 text-[14px] leading-7 text-muted">Selecting the right private security service is crucial for ensuring the safety of your business and assets. With myri...</p>
+            </article>
+
+            <article class="fade-card">
+              <div class="overflow-hidden rounded-[26px]">
+                <img src="https://framerusercontent.com/images/yjpxNehcNWCIfsmnRioM0yxDBk.webp?height=1022&width=2046" alt="Retail security strategies" class="h-[220px] w-full object-cover">
+              </div>
+              <h3 class="mt-5 font-display text-[22px] font-medium leading-[1.35] text-ink">Enhancing Retail Security: Strategies to Prevent Theft and Ensure</h3>
+              <p class="mt-3 text-[14px] leading-7 text-muted">The retail landscape is dynamic and vibrant, but it also presents unique challenges regarding security. The consta...</p>
+            </article>
+
+            <article class="fade-card">
+              <div class="overflow-hidden rounded-[26px]">
+                <img src="https://framerusercontent.com/images/UseqWw8VcSH4OuITlDSPGxxAM.webp?height=600&width=1200" alt="Hotel security role in guest safety" class="h-[220px] w-full object-cover">
+              </div>
+              <h3 class="mt-5 font-display text-[22px] font-medium leading-[1.35] text-ink">Securing Hospitality: The Role of Hotel Security in Guest Safety</h3>
+              <p class="mt-3 text-[14px] leading-7 text-muted">In the realm of hospitality, ensuring the safety and well-being of guests is a top priority. Hotel security is pivotal in creatin...</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative overflow-hidden bg-[#0c1016]">
+      <div class="footer-backdrop absolute inset-0">
+        <img src="https://framerusercontent.com/images/vg2wche2bbkhJXZjgEGVHHDXo.webp?height=1050&width=2100" alt="" class="h-full w-full object-cover">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-16 sm:px-7 lg:px-8 lg:py-20">
+        <div class="grid gap-5 lg:grid-cols-[1fr_1fr]">
+          <section class="rounded-shell bg-white p-7 shadow-card sm:p-8">
+            <img src="https://framerusercontent.com/images/EThTQuzQMMEDkkKAvZuxyqUEU.webp?height=319&width=600" alt="Wilbert's Protection logo" class="h-16 w-auto">
+            <h2 class="mt-8 font-display text-[44px] font-semibold leading-none tracking-[-0.05em] text-ink">Subscribe</h2>
+            <p class="mt-4 max-w-[420px] text-[16px] leading-7 text-muted">Sign up to hear from us about specials, sales, and events.</p>
+            <form class="mt-8 flex flex-col gap-3 rounded-full border border-line p-2 sm:flex-row sm:items-center">
+              <input type="email" placeholder="Type your email" class="w-full flex-1 rounded-full px-4 py-3 text-sm outline-none">
+              <button type="button" class="blue-button rounded-full px-7 py-3 text-sm font-semibold text-white transition hover:translate-y-[-1px]">Sign Up</button>
+            </form>
+            <div class="mt-8 flex items-center gap-4 text-ink">
+              <a href="#" aria-label="Facebook" class="transition hover:text-accent">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M13.5 9H16V6h-2.5C11.6 6 10 7.6 10 9.5V12H8v3h2v5h3v-5h2.4l.6-3H13v-2c0-.6.4-1 1-1z"/></svg>
+              </a>
+              <a href="#" aria-label="Instagram" class="transition hover:text-accent">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M7 3h10a4 4 0 014 4v10a4 4 0 01-4 4H7a4 4 0 01-4-4V7a4 4 0 014-4zm0 2a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2H7zm5 2.5A4.5 4.5 0 1112 16a4.5 4.5 0 010-9zm0 2A2.5 2.5 0 1012 14a2.5 2.5 0 000-5zm5.25-3.25a1 1 0 110 2 1 1 0 010-2z"/></svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="transition hover:text-accent">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M23 12s0-3.4-.4-5c-.2-.9-.9-1.6-1.8-1.8C19.2 5 12 5 12 5s-7.2 0-8.8.2c-.9.2-1.6.9-1.8 1.8C1 8.6 1 12 1 12s0 3.4.4 5c.2.9.9 1.6 1.8 1.8C4.8 19 12 19 12 19s7.2 0 8.8-.2c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-5 .4-5zm-14 3V9l5.2 3L9 15z"/></svg>
+              </a>
+            </div>
+            <p class="mt-10 text-[12px] text-[#555d68]">Copyright &copy; 2026 wilberts protection company- All Rights Reserved.</p>
+            <p class="mt-2 text-[12px] text-[#9aa2ad]">Powered by Cozmoo</p>
+          </section>
+
+          <section class="rounded-shell bg-white p-7 shadow-card sm:p-8">
+            <div class="grid gap-6 border-b border-line pb-7 sm:grid-cols-[0.9fr_1.1fr]">
+              <div>
+                <h3 class="font-display text-[18px] font-semibold text-ink">Pages</h3>
+                <div class="mt-5 space-y-3 text-[14px] text-muted">
+                  <a href="#home" class="block transition hover:text-accent">Home</a>
+                  <a href="#about" class="block transition hover:text-accent">About</a>
+                  <a href="#contact" class="block transition hover:text-accent">Contact</a>
+                  <a href="#blogs" class="block transition hover:text-accent">Blog</a>
+                  <a href="#" class="block transition hover:text-accent">Privacy policy</a>
+                </div>
+              </div>
+              <div class="border-l-0 pt-1 sm:border-l sm:border-line sm:pl-7">
+                <h3 class="font-display text-[18px] font-semibold text-ink">Contact Information</h3>
+                <div class="mt-5 space-y-5 text-[14px] leading-7 text-muted">
+                  <p>8618 Hawk Rd, Pearland, TX 77584</p>
+                  <p>WB@WILBERTSPROTECTION.COM</p>
+                  <p>+1 281-303-3802</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-7">
+              <h3 class="font-display text-[18px] font-semibold text-ink">Latest Blogs</h3>
+              <div class="mt-5 space-y-4">
+                <article class="grid grid-cols-[64px_1fr] gap-4 border-b border-line pb-4">
+                  <img src="https://framerusercontent.com/images/2OzYMUmgSxds8xIIpzU5FhwntI.webp?height=854&width=1280" alt="Mobile patrol services" class="h-14 w-16 rounded-xl object-cover">
+                  <div>
+                    <p class="text-[15px] font-medium leading-6 text-ink">Mobile Patrol Services: Advantages and Applications Across Indust</p>
+                    <p class="mt-1 text-[12px] leading-5 text-muted">In a world where security is paramount, mobile patrol services have emerged...</p>
+                  </div>
+                </article>
+                <article class="grid grid-cols-[64px_1fr] gap-4 border-b border-line pb-4">
+                  <img src="https://framerusercontent.com/images/XCRy4JT4MTvD5ZNfZR6wTHHAlA.webp?height=600&width=1200" alt="Event security best practices" class="h-14 w-16 rounded-xl object-cover">
+                  <div>
+                    <p class="text-[15px] font-medium leading-6 text-ink">Event Security Best Practices: Ensuring Safety at Every Occasion</p>
+                    <p class="mt-1 text-[12px] leading-5 text-muted">Hosting successful events requires meticulous planning, and event security i...</p>
+                  </div>
+                </article>
+                <article class="grid grid-cols-[64px_1fr] gap-4">
+                  <img src="https://framerusercontent.com/images/UseqWw8VcSH4OuITlDSPGxxAM.webp?height=600&width=1200" alt="Securing hospitality" class="h-14 w-16 rounded-xl object-cover">
+                  <div>
+                    <p class="text-[15px] font-medium leading-6 text-ink">Securing Hospitality: The Role of Hotel Security in Guest Safety</p>
+                    <p class="mt-1 text-[12px] leading-5 text-muted">In the realm of hospitality, ensuring the safety and well-being of guests is a...</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
